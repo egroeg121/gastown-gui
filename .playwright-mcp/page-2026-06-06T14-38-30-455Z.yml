@@ -1,0 +1,1680 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - generic [ref=e5]:
+        - img "Gas Town" [ref=e6]
+        - generic [ref=e7]: GAS TOWN
+      - generic [ref=e8]: footy
+      - generic [ref=e9]:
+        - generic [ref=e10]: assistant
+        - textbox "Tell Mayor what to build..." [ref=e11]
+        - button "send" [ref=e12] [cursor=pointer]:
+          - generic [ref=e13]: send
+        - button "visibility" [ref=e14] [cursor=pointer]:
+          - generic [ref=e15]: visibility
+    - generic [ref=e17]:
+      - button "dashboard" [ref=e18] [cursor=pointer]:
+        - generic [ref=e19]: dashboard
+      - button "local_shipping" [ref=e20] [cursor=pointer]:
+        - generic [ref=e21]: local_shipping
+      - button "task_alt Individual tasks (beads) and their completion status." [active] [ref=e1456] [cursor=pointer]:
+        - generic [ref=e23]: task_alt
+        - text: Individual tasks (beads) and their completion status.
+      - button "groups" [ref=e24] [cursor=pointer]:
+        - generic [ref=e25]: groups
+      - button "folder_special" [ref=e26] [cursor=pointer]:
+        - generic [ref=e27]: folder_special
+      - button "more_horiz 21 expand_more" [ref=e1089] [cursor=pointer]:
+        - generic [ref=e30]: more_horiz
+        - generic [ref=e1090]: "21"
+        - generic [ref=e31]: expand_more
+    - generic [ref=e32]:
+      - button "help_outline" [ref=e33] [cursor=pointer]:
+        - generic [ref=e34]: help_outline
+      - button "dark_mode" [ref=e35] [cursor=pointer]:
+        - generic [ref=e36]: dark_mode
+      - button "refresh" [ref=e37] [cursor=pointer]:
+        - generic [ref=e38]: refresh
+      - generic [ref=e41]: Connected
+  - main [ref=e42]:
+    - complementary [ref=e43]:
+      - generic [ref=e44]:
+        - heading "Agents" [level=2] [ref=e45]
+        - button "chevron_left" [ref=e46] [cursor=pointer]:
+          - generic [ref=e47]: chevron_left
+      - generic [ref=e48]:
+        - generic [ref=e1091]:
+          - heading "account_tree Agents" [level=3] [ref=e1092]:
+            - generic [ref=e1093]: account_tree
+            - text: Agents
+          - list [ref=e1094]:
+            - listitem [ref=e1095]:
+              - generic [ref=e1096] [cursor=pointer]:
+                - generic [ref=e1097]: account_balance
+                - generic [ref=e1098]: Mayor
+                - generic [ref=e1099]: "1"
+              - list [ref=e1100]:
+                - listitem [ref=e1101]:
+                  - generic [ref=e1102] [cursor=pointer]:
+                    - generic [ref=e1103]: play_circle
+                    - generic [ref=e1104]: mayor
+            - listitem [ref=e1105]:
+              - generic [ref=e1106] [cursor=pointer]:
+                - generic [ref=e1107]: gavel
+                - generic [ref=e1108]: Deacon
+                - generic [ref=e1109]: "1"
+              - list [ref=e1110]:
+                - listitem [ref=e1111]:
+                  - generic [ref=e1112] [cursor=pointer]:
+                    - generic [ref=e1113]: play_circle
+                    - generic [ref=e1114]: deacon
+            - listitem [ref=e1115]:
+              - generic [ref=e1116] [cursor=pointer]:
+                - generic [ref=e1117]: smart_toy
+                - generic [ref=e1118]: Polecats
+                - generic [ref=e1119]: "7"
+              - list [ref=e1120]:
+                - listitem [ref=e1121]:
+                  - generic [ref=e1122] [cursor=pointer]:
+                    - generic [ref=e1123]: play_circle
+                    - generic [ref=e1124]: chrome
+                - listitem [ref=e1125]:
+                  - generic [ref=e1126] [cursor=pointer]:
+                    - generic [ref=e1127]: play_circle
+                    - generic [ref=e1128]: rust
+                - listitem [ref=e1129]:
+                  - generic [ref=e1130] [cursor=pointer]:
+                    - generic [ref=e1131]: play_circle
+                    - generic [ref=e1132]: obsidian
+                - listitem [ref=e1133]:
+                  - generic [ref=e1134] [cursor=pointer]:
+                    - generic [ref=e1135]: play_circle
+                    - generic [ref=e1136]: chrome
+                - listitem [ref=e1137]:
+                  - generic [ref=e1138] [cursor=pointer]:
+                    - generic [ref=e1139]: play_circle
+                    - generic [ref=e1140]: rust
+                - listitem [ref=e1141]:
+                  - generic [ref=e1142] [cursor=pointer]:
+                    - generic [ref=e1143]: play_circle
+                    - generic [ref=e1144]: furiosa
+                - listitem [ref=e1145]:
+                  - generic [ref=e1146] [cursor=pointer]:
+                    - generic [ref=e1147]: play_circle
+                    - generic [ref=e1148]: nux
+            - listitem [ref=e1149]:
+              - generic [ref=e1150] [cursor=pointer]:
+                - generic [ref=e1151]: visibility
+                - generic [ref=e1152]: Witnesses
+                - generic [ref=e1153]: "4"
+              - list [ref=e1154]:
+                - listitem [ref=e1155]:
+                  - generic [ref=e1156] [cursor=pointer]:
+                    - generic [ref=e1157]: play_circle
+                    - generic [ref=e1158]: witness
+                - listitem [ref=e1159]:
+                  - generic [ref=e1160] [cursor=pointer]:
+                    - generic [ref=e1161]: play_circle
+                    - generic [ref=e1162]: witness
+                - listitem [ref=e1163]:
+                  - generic [ref=e1164] [cursor=pointer]:
+                    - generic [ref=e1165]: play_circle
+                    - generic [ref=e1166]: witness
+                - listitem [ref=e1167]:
+                  - generic [ref=e1168] [cursor=pointer]:
+                    - generic [ref=e1169]: play_circle
+                    - generic [ref=e1170]: witness
+            - listitem [ref=e1171]:
+              - generic [ref=e1172] [cursor=pointer]:
+                - generic [ref=e1173]: precision_manufacturing
+                - generic [ref=e1174]: Refineries
+                - generic [ref=e1175]: "4"
+              - list [ref=e1176]:
+                - listitem [ref=e1177]:
+                  - generic [ref=e1178] [cursor=pointer]:
+                    - generic [ref=e1179]: play_circle
+                    - generic [ref=e1180]: refinery
+                - listitem [ref=e1181]:
+                  - generic [ref=e1182] [cursor=pointer]:
+                    - generic [ref=e1183]: play_circle
+                    - generic [ref=e1184]: refinery
+                - listitem [ref=e1185]:
+                  - generic [ref=e1186] [cursor=pointer]:
+                    - generic [ref=e1187]: play_circle
+                    - generic [ref=e1188]: refinery
+                - listitem [ref=e1189]:
+                  - generic [ref=e1190] [cursor=pointer]:
+                    - generic [ref=e1191]: play_circle
+                    - generic [ref=e1192]: refinery
+            - listitem [ref=e1193]:
+              - generic [ref=e1194] [cursor=pointer]:
+                - generic [ref=e1195]: settings
+                - generic [ref=e1196]: System
+                - generic [ref=e1197]: "1"
+              - list [ref=e1198]:
+                - listitem [ref=e1199]:
+                  - generic [ref=e1200] [cursor=pointer]:
+                    - generic [ref=e1201]: schedule
+                    - generic [ref=e1202]: georgeb
+        - generic [ref=e1203]:
+          - heading "settings_applications Services" [level=3] [ref=e1204]:
+            - generic [ref=e1205]: settings_applications
+            - text: Services
+          - generic [ref=e1206]:
+            - generic [ref=e1207]:
+              - generic [ref=e1208]:
+                - generic [ref=e1209]: account_balance
+                - generic [ref=e1210]: Mayor
+                - generic [ref=e1211]: Running
+              - generic [ref=e1212]:
+                - button "stop" [ref=e1213] [cursor=pointer]:
+                  - generic [ref=e1214]: stop
+                - button "refresh" [ref=e1215] [cursor=pointer]:
+                  - generic [ref=e1216]: refresh
+            - generic [ref=e1217]:
+              - generic [ref=e1218]:
+                - generic [ref=e1219]: settings
+                - generic [ref=e1220]: Deacon
+                - generic [ref=e1221]: Running
+              - generic [ref=e1222]:
+                - button "stop" [ref=e1223] [cursor=pointer]:
+                  - generic [ref=e1224]: stop
+                - button "refresh" [ref=e1225] [cursor=pointer]:
+                  - generic [ref=e1226]: refresh
+            - generic [ref=e1227]:
+              - generic [ref=e1228]:
+                - generic [ref=e1229]: visibility
+                - generic [ref=e1230]: Witness
+                - generic [ref=e1231]: Running
+              - generic [ref=e1232]:
+                - button "stop" [ref=e1233] [cursor=pointer]:
+                  - generic [ref=e1234]: stop
+                - button "refresh" [ref=e1235] [cursor=pointer]:
+                  - generic [ref=e1236]: refresh
+            - generic [ref=e1237]:
+              - generic [ref=e1238]:
+                - generic [ref=e1239]: precision_manufacturing
+                - generic [ref=e1240]: Refinery
+                - generic [ref=e1241]: Running
+              - generic [ref=e1242]:
+                - button "stop" [ref=e1243] [cursor=pointer]:
+                  - generic [ref=e1244]: stop
+                - button "refresh" [ref=e1245] [cursor=pointer]:
+                  - generic [ref=e1246]: refresh
+        - generic [ref=e1247]:
+          - heading "insights Stats" [level=3] [ref=e1248]:
+            - generic [ref=e1249]: insights
+            - text: Stats
+          - generic [ref=e1250]:
+            - generic [ref=e1251]:
+              - generic [ref=e1252]: folder_special
+              - generic [ref=e1253]:
+                - generic [ref=e1254]: "4"
+                - generic [ref=e1255]: Rigs
+            - generic [ref=e1256]:
+              - generic [ref=e1257]: person
+              - generic [ref=e1258]:
+                - generic [ref=e1259]: "17"
+                - generic [ref=e1260]: Running
+            - generic [ref=e1261]:
+              - generic [ref=e1262]: pending
+              - generic [ref=e1263]:
+                - generic [ref=e1264]: "0"
+                - generic [ref=e1265]: Working
+    - generic [ref=e1457]:
+      - generic [ref=e1458]:
+        - heading "All Work" [level=1] [ref=e1459]
+        - generic [ref=e1460]:
+          - button "list All" [ref=e1461] [cursor=pointer]:
+            - generic [ref=e1462]: list
+            - text: All
+          - button "pending Open" [ref=e1463] [cursor=pointer]:
+            - generic [ref=e1464]: pending
+            - text: Open
+          - button "check_circle Completed" [ref=e1465] [cursor=pointer]:
+            - generic [ref=e1466]: check_circle
+            - text: Completed
+        - button "add New Task" [ref=e1468] [cursor=pointer]:
+          - generic [ref=e1469]: add
+          - text: New Task
+      - generic [ref=e1470]:
+        - generic [ref=e1471] [cursor=pointer]:
+          - generic [ref=e1472]:
+            - generic [ref=e1474]: radio_button_unchecked
+            - generic [ref=e1475]:
+              - 'heading "🤝 HANDOFF: Witness patrol cycle 3" [level=3] [ref=e1476]'
+              - generic [ref=e1477]:
+                - generic [ref=e1478]: "#hq-0mn"
+                - generic [ref=e1479]:
+                  - generic [ref=e1480]: task_alt
+                  - text: task
+                - generic [ref=e1481]:
+                  - generic [ref=e1482]: person
+                  - text: witness
+            - generic [ref=e1483]: P1
+          - generic [ref=e1484]:
+            - generic [ref=e1485]: Created 1h ago
+            - generic [ref=e1486]:
+              - button "rocket_launch Sling" [ref=e1487]:
+                - generic [ref=e1488]: rocket_launch
+                - text: Sling
+              - button "check_circle" [ref=e1489]:
+                - generic [ref=e1490]: check_circle
+              - button "pause_circle" [ref=e1491]:
+                - generic [ref=e1492]: pause_circle
+              - button "cancel" [ref=e1493]:
+                - generic [ref=e1494]: cancel
+              - button "person_add" [ref=e1495]:
+                - generic [ref=e1496]: person_add
+        - generic [ref=e1497] [cursor=pointer]:
+          - generic [ref=e1498]:
+            - generic [ref=e1500]: pending
+            - generic [ref=e1501]:
+              - 'heading "Town: route Gas Town workers to qwen3:8b (LiteLLM-proxied; fallback to custom agent if brittle)" [level=3] [ref=e1502]'
+              - generic [ref=e1503]:
+                - generic [ref=e1504]: "#hq-5ik"
+                - generic [ref=e1505]:
+                  - generic [ref=e1506]: task_alt
+                  - text: task
+                - generic [ref=e1507]:
+                  - generic [ref=e1508]: person
+                  - text: mayor
+            - generic [ref=e1509]: P1
+          - generic [ref=e1510]:
+            - generic [ref=e1511]: Created 2h ago
+            - generic [ref=e1512]:
+              - button "rocket_launch Sling" [disabled] [ref=e1513]:
+                - generic [ref=e1514]: rocket_launch
+                - text: Sling
+              - button "check_circle" [ref=e1515]:
+                - generic [ref=e1516]: check_circle
+              - button "pause_circle" [ref=e1517]:
+                - generic [ref=e1518]: pause_circle
+              - button "cancel" [ref=e1519]:
+                - generic [ref=e1520]: cancel
+              - button "person_add" [ref=e1521]:
+                - generic [ref=e1522]: person_add
+        - generic [ref=e1523] [cursor=pointer]:
+          - generic [ref=e1524]:
+            - generic [ref=e1526]: radio_button_unchecked
+            - generic [ref=e1527]:
+              - 'heading "🤝 HANDOFF: Witness — polecat furiosa completed" [level=3] [ref=e1528]'
+              - generic [ref=e1529]:
+                - generic [ref=e1530]: "#hq-230"
+                - generic [ref=e1531]:
+                  - generic [ref=e1532]: task_alt
+                  - text: task
+            - generic [ref=e1533]: P1
+          - generic [ref=e1534]:
+            - generic [ref=e1535]: Created 2h ago
+            - generic [ref=e1536]:
+              - button "rocket_launch Sling" [ref=e1537]:
+                - generic [ref=e1538]: rocket_launch
+                - text: Sling
+              - button "check_circle" [ref=e1539]:
+                - generic [ref=e1540]: check_circle
+              - button "pause_circle" [ref=e1541]:
+                - generic [ref=e1542]: pause_circle
+              - button "cancel" [ref=e1543]:
+                - generic [ref=e1544]: cancel
+              - button "person_add" [ref=e1545]:
+                - generic [ref=e1546]: person_add
+        - generic [ref=e1547] [cursor=pointer]:
+          - generic [ref=e1548]:
+            - generic [ref=e1550]: radio_button_unchecked
+            - generic [ref=e1551]:
+              - 'heading "🤝 HANDOFF: Witness post-rust-done" [level=3] [ref=e1552]'
+              - generic [ref=e1553]:
+                - generic [ref=e1554]: "#hq-3hg"
+                - generic [ref=e1555]:
+                  - generic [ref=e1556]: task_alt
+                  - text: task
+                - generic [ref=e1557]:
+                  - generic [ref=e1558]: person
+                  - text: witness
+            - generic [ref=e1559]: P1
+          - generic [ref=e1560]:
+            - generic [ref=e1561]: Created 2h ago
+            - generic [ref=e1562]:
+              - button "rocket_launch Sling" [ref=e1563]:
+                - generic [ref=e1564]: rocket_launch
+                - text: Sling
+              - button "check_circle" [ref=e1565]:
+                - generic [ref=e1566]: check_circle
+              - button "pause_circle" [ref=e1567]:
+                - generic [ref=e1568]: pause_circle
+              - button "cancel" [ref=e1569]:
+                - generic [ref=e1570]: cancel
+              - button "person_add" [ref=e1571]:
+                - generic [ref=e1572]: person_add
+        - generic [ref=e1573] [cursor=pointer]:
+          - generic [ref=e1574]:
+            - generic [ref=e1576]: radio_button_unchecked
+            - generic [ref=e1577]:
+              - heading "gg-gastown_gui-polecat-chrome" [level=3] [ref=e1578]
+              - generic [ref=e1579]:
+                - generic [ref=e1580]: "#gg-gastown_gui-polecat-chrome"
+                - generic [ref=e1581]:
+                  - generic [ref=e1582]: task_alt
+                  - text: task
+            - generic [ref=e1583]: P2
+          - generic [ref=e1584]:
+            - generic [ref=e1585]: Created 5m ago
+            - generic [ref=e1586]:
+              - button "rocket_launch Sling" [ref=e1587]:
+                - generic [ref=e1588]: rocket_launch
+                - text: Sling
+              - button "check_circle" [ref=e1589]:
+                - generic [ref=e1590]: check_circle
+              - button "pause_circle" [ref=e1591]:
+                - generic [ref=e1592]: pause_circle
+              - button "cancel" [ref=e1593]:
+                - generic [ref=e1594]: cancel
+              - button "person_add" [ref=e1595]:
+                - generic [ref=e1596]: person_add
+        - generic [ref=e1597] [cursor=pointer]:
+          - generic [ref=e1598]:
+            - generic [ref=e1600]: radio_button_unchecked
+            - generic [ref=e1601]:
+              - heading "ig-igor-polecat-slit" [level=3] [ref=e1602]
+              - generic [ref=e1603]:
+                - generic [ref=e1604]: "#ig-igor-polecat-slit"
+                - generic [ref=e1605]:
+                  - generic [ref=e1606]: task_alt
+                  - text: task
+            - generic [ref=e1607]: P2
+          - generic [ref=e1608]:
+            - generic [ref=e1609]: Created 1h ago
+            - generic [ref=e1610]:
+              - button "rocket_launch Sling" [ref=e1611]:
+                - generic [ref=e1612]: rocket_launch
+                - text: Sling
+              - button "check_circle" [ref=e1613]:
+                - generic [ref=e1614]: check_circle
+              - button "pause_circle" [ref=e1615]:
+                - generic [ref=e1616]: pause_circle
+              - button "cancel" [ref=e1617]:
+                - generic [ref=e1618]: cancel
+              - button "person_add" [ref=e1619]:
+                - generic [ref=e1620]: person_add
+        - generic [ref=e1621] [cursor=pointer]:
+          - generic [ref=e1622]:
+            - generic [ref=e1624]: radio_button_unchecked
+            - generic [ref=e1625]:
+              - heading "ig-igor-polecat-nux" [level=3] [ref=e1626]
+              - generic [ref=e1627]:
+                - generic [ref=e1628]: "#ig-igor-polecat-nux"
+                - generic [ref=e1629]:
+                  - generic [ref=e1630]: task_alt
+                  - text: task
+            - generic [ref=e1631]: P2
+          - generic [ref=e1632]:
+            - generic [ref=e1633]: Created 1h ago
+            - generic [ref=e1634]:
+              - button "rocket_launch Sling" [ref=e1635]:
+                - generic [ref=e1636]: rocket_launch
+                - text: Sling
+              - button "check_circle" [ref=e1637]:
+                - generic [ref=e1638]: check_circle
+              - button "pause_circle" [ref=e1639]:
+                - generic [ref=e1640]: pause_circle
+              - button "cancel" [ref=e1641]:
+                - generic [ref=e1642]: cancel
+              - button "person_add" [ref=e1643]:
+                - generic [ref=e1644]: person_add
+        - generic [ref=e1645] [cursor=pointer]:
+          - generic [ref=e1646]:
+            - generic [ref=e1648]: radio_button_unchecked
+            - generic [ref=e1649]:
+              - heading "gg-gastown_gui-polecat-rust" [level=3] [ref=e1650]
+              - generic [ref=e1651]:
+                - generic [ref=e1652]: "#gg-gastown_gui-polecat-rust"
+                - generic [ref=e1653]:
+                  - generic [ref=e1654]: task_alt
+                  - text: task
+            - generic [ref=e1655]: P2
+          - generic [ref=e1656]:
+            - generic [ref=e1657]: Created 2h ago
+            - generic [ref=e1658]:
+              - button "rocket_launch Sling" [ref=e1659]:
+                - generic [ref=e1660]: rocket_launch
+                - text: Sling
+              - button "check_circle" [ref=e1661]:
+                - generic [ref=e1662]: check_circle
+              - button "pause_circle" [ref=e1663]:
+                - generic [ref=e1664]: pause_circle
+              - button "cancel" [ref=e1665]:
+                - generic [ref=e1666]: cancel
+              - button "person_add" [ref=e1667]:
+                - generic [ref=e1668]: person_add
+        - generic [ref=e1669] [cursor=pointer]:
+          - generic [ref=e1670]:
+            - generic [ref=e1672]: radio_button_unchecked
+            - generic [ref=e1673]:
+              - heading "ftft-films_to_fly_to-polecat-chrome" [level=3] [ref=e1674]
+              - generic [ref=e1675]:
+                - generic [ref=e1676]: "#ftft-films_to_fly_to-polecat-chrome"
+                - generic [ref=e1677]:
+                  - generic [ref=e1678]: task_alt
+                  - text: task
+            - generic [ref=e1679]: P2
+          - generic [ref=e1680]:
+            - generic [ref=e1681]: Created 2h ago
+            - generic [ref=e1682]:
+              - button "rocket_launch Sling" [ref=e1683]:
+                - generic [ref=e1684]: rocket_launch
+                - text: Sling
+              - button "check_circle" [ref=e1685]:
+                - generic [ref=e1686]: check_circle
+              - button "pause_circle" [ref=e1687]:
+                - generic [ref=e1688]: pause_circle
+              - button "cancel" [ref=e1689]:
+                - generic [ref=e1690]: cancel
+              - button "person_add" [ref=e1691]:
+                - generic [ref=e1692]: person_add
+        - generic [ref=e1693] [cursor=pointer]:
+          - generic [ref=e1694]:
+            - generic [ref=e1696]: radio_button_unchecked
+            - generic [ref=e1697]:
+              - heading "ftft-films_to_fly_to-polecat-rust" [level=3] [ref=e1698]
+              - generic [ref=e1699]:
+                - generic [ref=e1700]: "#ftft-films_to_fly_to-polecat-rust"
+                - generic [ref=e1701]:
+                  - generic [ref=e1702]: task_alt
+                  - text: task
+            - generic [ref=e1703]: P2
+          - generic [ref=e1704]:
+            - generic [ref=e1705]: Created 3h ago
+            - generic [ref=e1706]:
+              - button "rocket_launch Sling" [ref=e1707]:
+                - generic [ref=e1708]: rocket_launch
+                - text: Sling
+              - button "check_circle" [ref=e1709]:
+                - generic [ref=e1710]: check_circle
+              - button "pause_circle" [ref=e1711]:
+                - generic [ref=e1712]: pause_circle
+              - button "cancel" [ref=e1713]:
+                - generic [ref=e1714]: cancel
+              - button "person_add" [ref=e1715]:
+                - generic [ref=e1716]: person_add
+        - generic [ref=e1717] [cursor=pointer]:
+          - generic [ref=e1718]:
+            - generic [ref=e1720]: radio_button_unchecked
+            - generic [ref=e1721]:
+              - heading "Witness for gastown_gui - monitors polecat health and progress." [level=3] [ref=e1722]
+              - generic [ref=e1723]:
+                - generic [ref=e1724]: "#gg-gastown_gui-witness"
+                - generic [ref=e1725]:
+                  - generic [ref=e1726]: task_alt
+                  - text: task
+            - generic [ref=e1727]: P2
+          - generic [ref=e1728]:
+            - generic [ref=e1729]: Created 3h ago
+            - generic [ref=e1730]:
+              - button "rocket_launch Sling" [ref=e1731]:
+                - generic [ref=e1732]: rocket_launch
+                - text: Sling
+              - button "check_circle" [ref=e1733]:
+                - generic [ref=e1734]: check_circle
+              - button "pause_circle" [ref=e1735]:
+                - generic [ref=e1736]: pause_circle
+              - button "cancel" [ref=e1737]:
+                - generic [ref=e1738]: cancel
+              - button "person_add" [ref=e1739]:
+                - generic [ref=e1740]: person_add
+        - generic [ref=e1741] [cursor=pointer]:
+          - generic [ref=e1742]:
+            - generic [ref=e1744]: radio_button_unchecked
+            - generic [ref=e1745]:
+              - heading "ft-footy_track-polecat-obsidian" [level=3] [ref=e1746]
+              - generic [ref=e1747]:
+                - generic [ref=e1748]: "#ft-footy_track-polecat-obsidian"
+                - generic [ref=e1749]:
+                  - generic [ref=e1750]: task_alt
+                  - text: task
+            - generic [ref=e1751]: P2
+          - generic [ref=e1752]:
+            - generic [ref=e1753]: Created 4h ago
+            - generic [ref=e1754]:
+              - button "rocket_launch Sling" [ref=e1755]:
+                - generic [ref=e1756]: rocket_launch
+                - text: Sling
+              - button "check_circle" [ref=e1757]:
+                - generic [ref=e1758]: check_circle
+              - button "pause_circle" [ref=e1759]:
+                - generic [ref=e1760]: pause_circle
+              - button "cancel" [ref=e1761]:
+                - generic [ref=e1762]: cancel
+              - button "person_add" [ref=e1763]:
+                - generic [ref=e1764]: person_add
+        - generic [ref=e1765] [cursor=pointer]:
+          - generic [ref=e1766]:
+            - generic [ref=e1768]: radio_button_unchecked
+            - generic [ref=e1769]:
+              - heading "ig-igor-polecat-furiosa" [level=3] [ref=e1770]
+              - generic [ref=e1771]:
+                - generic [ref=e1772]: "#ig-igor-polecat-furiosa"
+                - generic [ref=e1773]:
+                  - generic [ref=e1774]: task_alt
+                  - text: task
+            - generic [ref=e1775]: P2
+          - generic [ref=e1776]:
+            - generic [ref=e1777]: Created 4h ago
+            - generic [ref=e1778]:
+              - button "rocket_launch Sling" [ref=e1779]:
+                - generic [ref=e1780]: rocket_launch
+                - text: Sling
+              - button "check_circle" [ref=e1781]:
+                - generic [ref=e1782]: check_circle
+              - button "pause_circle" [ref=e1783]:
+                - generic [ref=e1784]: pause_circle
+              - button "cancel" [ref=e1785]:
+                - generic [ref=e1786]: cancel
+              - button "person_add" [ref=e1787]:
+                - generic [ref=e1788]: person_add
+        - generic [ref=e1789] [cursor=pointer]:
+          - generic [ref=e1790]:
+            - generic [ref=e1792]: radio_button_unchecked
+            - generic [ref=e1793]:
+              - heading "Refinery for igor - processes merge queue." [level=3] [ref=e1794]
+              - generic [ref=e1795]:
+                - generic [ref=e1796]: "#ig-igor-refinery"
+                - generic [ref=e1797]:
+                  - generic [ref=e1798]: task_alt
+                  - text: task
+            - generic [ref=e1799]: P2
+          - generic [ref=e1800]:
+            - generic [ref=e1801]: Created 4h ago
+            - generic [ref=e1802]:
+              - button "rocket_launch Sling" [ref=e1803]:
+                - generic [ref=e1804]: rocket_launch
+                - text: Sling
+              - button "check_circle" [ref=e1805]:
+                - generic [ref=e1806]: check_circle
+              - button "pause_circle" [ref=e1807]:
+                - generic [ref=e1808]: pause_circle
+              - button "cancel" [ref=e1809]:
+                - generic [ref=e1810]: cancel
+              - button "person_add" [ref=e1811]:
+                - generic [ref=e1812]: person_add
+        - generic [ref=e1813] [cursor=pointer]:
+          - generic [ref=e1814]:
+            - generic [ref=e1816]: radio_button_unchecked
+            - generic [ref=e1817]:
+              - heading "Witness for igor - monitors polecat health and progress." [level=3] [ref=e1818]
+              - generic [ref=e1819]:
+                - generic [ref=e1820]: "#ig-igor-witness"
+                - generic [ref=e1821]:
+                  - generic [ref=e1822]: task_alt
+                  - text: task
+            - generic [ref=e1823]: P2
+          - generic [ref=e1824]:
+            - generic [ref=e1825]: Created 4h ago
+            - generic [ref=e1826]:
+              - button "rocket_launch Sling" [ref=e1827]:
+                - generic [ref=e1828]: rocket_launch
+                - text: Sling
+              - button "check_circle" [ref=e1829]:
+                - generic [ref=e1830]: check_circle
+              - button "pause_circle" [ref=e1831]:
+                - generic [ref=e1832]: pause_circle
+              - button "cancel" [ref=e1833]:
+                - generic [ref=e1834]: cancel
+              - button "person_add" [ref=e1835]:
+                - generic [ref=e1836]: person_add
+        - generic [ref=e1837] [cursor=pointer]:
+          - generic [ref=e1838]:
+            - generic [ref=e1840]: radio_button_unchecked
+            - generic [ref=e1841]:
+              - heading "Refinery for films_to_fly_to - processes merge queue." [level=3] [ref=e1842]
+              - generic [ref=e1843]:
+                - generic [ref=e1844]: "#ftft-films_to_fly_to-refinery"
+                - generic [ref=e1845]:
+                  - generic [ref=e1846]: task_alt
+                  - text: task
+            - generic [ref=e1847]: P2
+          - generic [ref=e1848]:
+            - generic [ref=e1849]: Created 4h ago
+            - generic [ref=e1850]:
+              - button "rocket_launch Sling" [ref=e1851]:
+                - generic [ref=e1852]: rocket_launch
+                - text: Sling
+              - button "check_circle" [ref=e1853]:
+                - generic [ref=e1854]: check_circle
+              - button "pause_circle" [ref=e1855]:
+                - generic [ref=e1856]: pause_circle
+              - button "cancel" [ref=e1857]:
+                - generic [ref=e1858]: cancel
+              - button "person_add" [ref=e1859]:
+                - generic [ref=e1860]: person_add
+        - generic [ref=e1861] [cursor=pointer]:
+          - generic [ref=e1862]:
+            - generic [ref=e1864]: radio_button_unchecked
+            - generic [ref=e1865]:
+              - heading "Witness for films_to_fly_to - monitors polecat health and progress." [level=3] [ref=e1866]
+              - generic [ref=e1867]:
+                - generic [ref=e1868]: "#ftft-films_to_fly_to-witness"
+                - generic [ref=e1869]:
+                  - generic [ref=e1870]: task_alt
+                  - text: task
+            - generic [ref=e1871]: P2
+          - generic [ref=e1872]:
+            - generic [ref=e1873]: Created 4h ago
+            - generic [ref=e1874]:
+              - button "rocket_launch Sling" [ref=e1875]:
+                - generic [ref=e1876]: rocket_launch
+                - text: Sling
+              - button "check_circle" [ref=e1877]:
+                - generic [ref=e1878]: check_circle
+              - button "pause_circle" [ref=e1879]:
+                - generic [ref=e1880]: pause_circle
+              - button "cancel" [ref=e1881]:
+                - generic [ref=e1882]: cancel
+              - button "person_add" [ref=e1883]:
+                - generic [ref=e1884]: person_add
+        - generic [ref=e1885] [cursor=pointer]:
+          - generic [ref=e1886]:
+            - generic [ref=e1888]: radio_button_unchecked
+            - generic [ref=e1889]:
+              - heading "Refinery for ba_film_rating - processes merge queue." [level=3] [ref=e1890]
+              - generic [ref=e1891]:
+                - generic [ref=e1892]: "#bfr-ba_film_rating-refinery"
+                - generic [ref=e1893]:
+                  - generic [ref=e1894]: task_alt
+                  - text: task
+            - generic [ref=e1895]: P2
+          - generic [ref=e1896]:
+            - generic [ref=e1897]: Created 4h ago
+            - generic [ref=e1898]:
+              - button "rocket_launch Sling" [ref=e1899]:
+                - generic [ref=e1900]: rocket_launch
+                - text: Sling
+              - button "check_circle" [ref=e1901]:
+                - generic [ref=e1902]: check_circle
+              - button "pause_circle" [ref=e1903]:
+                - generic [ref=e1904]: pause_circle
+              - button "cancel" [ref=e1905]:
+                - generic [ref=e1906]: cancel
+              - button "person_add" [ref=e1907]:
+                - generic [ref=e1908]: person_add
+        - generic [ref=e1909] [cursor=pointer]:
+          - generic [ref=e1910]:
+            - generic [ref=e1912]: radio_button_unchecked
+            - generic [ref=e1913]:
+              - heading "Witness for ba_film_rating - monitors polecat health and progress." [level=3] [ref=e1914]
+              - generic [ref=e1915]:
+                - generic [ref=e1916]: "#bfr-ba_film_rating-witness"
+                - generic [ref=e1917]:
+                  - generic [ref=e1918]: task_alt
+                  - text: task
+            - generic [ref=e1919]: P2
+          - generic [ref=e1920]:
+            - generic [ref=e1921]: Created 4h ago
+            - generic [ref=e1922]:
+              - button "rocket_launch Sling" [ref=e1923]:
+                - generic [ref=e1924]: rocket_launch
+                - text: Sling
+              - button "check_circle" [ref=e1925]:
+                - generic [ref=e1926]: check_circle
+              - button "pause_circle" [ref=e1927]:
+                - generic [ref=e1928]: pause_circle
+              - button "cancel" [ref=e1929]:
+                - generic [ref=e1930]: cancel
+              - button "person_add" [ref=e1931]:
+                - generic [ref=e1932]: person_add
+        - generic [ref=e1933] [cursor=pointer]:
+          - generic [ref=e1934]:
+            - generic [ref=e1936]: radio_button_unchecked
+            - generic [ref=e1937]:
+              - heading "Crew worker georgeb in footy_track - human-managed persistent workspace." [level=3] [ref=e1938]
+              - generic [ref=e1939]:
+                - generic [ref=e1940]: "#ft-footy_track-crew-georgeb"
+                - generic [ref=e1941]:
+                  - generic [ref=e1942]: task_alt
+                  - text: task
+            - generic [ref=e1943]: P2
+          - generic [ref=e1944]:
+            - generic [ref=e1945]: Created 03/06/2026
+            - generic [ref=e1946]:
+              - button "rocket_launch Sling" [ref=e1947]:
+                - generic [ref=e1948]: rocket_launch
+                - text: Sling
+              - button "check_circle" [ref=e1949]:
+                - generic [ref=e1950]: check_circle
+              - button "pause_circle" [ref=e1951]:
+                - generic [ref=e1952]: pause_circle
+              - button "cancel" [ref=e1953]:
+                - generic [ref=e1954]: cancel
+              - button "person_add" [ref=e1955]:
+                - generic [ref=e1956]: person_add
+        - generic [ref=e1957] [cursor=pointer]:
+          - generic [ref=e1958]:
+            - generic [ref=e1960]: radio_button_unchecked
+            - generic [ref=e1961]:
+              - heading "Refinery for footy_track - processes merge queue." [level=3] [ref=e1962]
+              - generic [ref=e1963]:
+                - generic [ref=e1964]: "#ft-footy_track-refinery"
+                - generic [ref=e1965]:
+                  - generic [ref=e1966]: task_alt
+                  - text: task
+            - generic [ref=e1967]: P2
+          - generic [ref=e1968]:
+            - generic [ref=e1969]: Created 03/06/2026
+            - generic [ref=e1970]:
+              - button "rocket_launch Sling" [ref=e1971]:
+                - generic [ref=e1972]: rocket_launch
+                - text: Sling
+              - button "check_circle" [ref=e1973]:
+                - generic [ref=e1974]: check_circle
+              - button "pause_circle" [ref=e1975]:
+                - generic [ref=e1976]: pause_circle
+              - button "cancel" [ref=e1977]:
+                - generic [ref=e1978]: cancel
+              - button "person_add" [ref=e1979]:
+                - generic [ref=e1980]: person_add
+        - generic [ref=e1981] [cursor=pointer]:
+          - generic [ref=e1982]:
+            - generic [ref=e1984]: radio_button_unchecked
+            - generic [ref=e1985]:
+              - heading "Witness for footy_track - monitors polecat health and progress." [level=3] [ref=e1986]
+              - generic [ref=e1987]:
+                - generic [ref=e1988]: "#ft-footy_track-witness"
+                - generic [ref=e1989]:
+                  - generic [ref=e1990]: task_alt
+                  - text: task
+            - generic [ref=e1991]: P2
+          - generic [ref=e1992]:
+            - generic [ref=e1993]: Created 03/06/2026
+            - generic [ref=e1994]:
+              - button "rocket_launch Sling" [ref=e1995]:
+                - generic [ref=e1996]: rocket_launch
+                - text: Sling
+              - button "check_circle" [ref=e1997]:
+                - generic [ref=e1998]: check_circle
+              - button "pause_circle" [ref=e1999]:
+                - generic [ref=e2000]: pause_circle
+              - button "cancel" [ref=e2001]:
+                - generic [ref=e2002]: cancel
+              - button "person_add" [ref=e2003]:
+                - generic [ref=e2004]: person_add
+        - generic [ref=e2005] [cursor=pointer]:
+          - generic [ref=e2006]:
+            - generic [ref=e2008]: radio_button_unchecked
+            - generic [ref=e2009]:
+              - heading "Deacon (daemon beacon) - receives mechanical heartbeats, runs town plugins and monitoring." [level=3] [ref=e2010]
+              - generic [ref=e2011]:
+                - generic [ref=e2012]: "#hq-deacon"
+                - generic [ref=e2013]:
+                  - generic [ref=e2014]: task_alt
+                  - text: task
+            - generic [ref=e2015]: P2
+          - generic [ref=e2016]:
+            - generic [ref=e2017]: Created 03/06/2026
+            - generic [ref=e2018]:
+              - button "rocket_launch Sling" [ref=e2019]:
+                - generic [ref=e2020]: rocket_launch
+                - text: Sling
+              - button "check_circle" [ref=e2021]:
+                - generic [ref=e2022]: check_circle
+              - button "pause_circle" [ref=e2023]:
+                - generic [ref=e2024]: pause_circle
+              - button "cancel" [ref=e2025]:
+                - generic [ref=e2026]: cancel
+              - button "person_add" [ref=e2027]:
+                - generic [ref=e2028]: person_add
+        - generic [ref=e2029] [cursor=pointer]:
+          - generic [ref=e2030]:
+            - generic [ref=e2032]: radio_button_unchecked
+            - generic [ref=e2033]:
+              - heading "Mayor - global coordinator, handles cross-rig communication and escalations." [level=3] [ref=e2034]
+              - generic [ref=e2035]:
+                - generic [ref=e2036]: "#hq-mayor"
+                - generic [ref=e2037]:
+                  - generic [ref=e2038]: task_alt
+                  - text: task
+            - generic [ref=e2039]: P2
+          - generic [ref=e2040]:
+            - generic [ref=e2041]: Created 03/06/2026
+            - generic [ref=e2042]:
+              - button "rocket_launch Sling" [ref=e2043]:
+                - generic [ref=e2044]: rocket_launch
+                - text: Sling
+              - button "check_circle" [ref=e2045]:
+                - generic [ref=e2046]: check_circle
+              - button "pause_circle" [ref=e2047]:
+                - generic [ref=e2048]: pause_circle
+              - button "cancel" [ref=e2049]:
+                - generic [ref=e2050]: cancel
+              - button "person_add" [ref=e2051]:
+                - generic [ref=e2052]: person_add
+        - generic [ref=e2053] [cursor=pointer]:
+          - generic [ref=e2054]:
+            - generic [ref=e2056]: radio_button_unchecked
+            - generic [ref=e2057]:
+              - 'heading "Gas Town: opportunist watcher — autonomously work backlog during spare-credit windows" [level=3] [ref=e2058]'
+              - generic [ref=e2059]:
+                - generic [ref=e2060]: "#hq-dqq"
+                - generic [ref=e2061]:
+                  - generic [ref=e2062]: task_alt
+                  - text: task
+            - generic [ref=e2063]: P3
+          - generic [ref=e2064]:
+            - generic [ref=e2065]: Created 39m ago
+            - generic [ref=e2066]:
+              - button "rocket_launch Sling" [ref=e2067]:
+                - generic [ref=e2068]: rocket_launch
+                - text: Sling
+              - button "check_circle" [ref=e2069]:
+                - generic [ref=e2070]: check_circle
+              - button "pause_circle" [ref=e2071]:
+                - generic [ref=e2072]: pause_circle
+              - button "cancel" [ref=e2073]:
+                - generic [ref=e2074]: cancel
+              - button "person_add" [ref=e2075]:
+                - generic [ref=e2076]: person_add
+        - generic [ref=e2077] [cursor=pointer]:
+          - generic [ref=e2078]:
+            - generic [ref=e2080]: radio_button_unchecked
+            - generic [ref=e2081]:
+              - 'heading "Gas Town: hats (specialised worker role profiles)" [level=3] [ref=e2082]'
+              - generic [ref=e2083]:
+                - generic [ref=e2084]: "#hq-jbe"
+                - generic [ref=e2085]:
+                  - generic [ref=e2086]: task_alt
+                  - text: task
+            - generic [ref=e2087]: P3
+          - generic [ref=e2088]:
+            - generic [ref=e2089]: Created 43m ago
+            - generic [ref=e2090]:
+              - button "rocket_launch Sling" [ref=e2091]:
+                - generic [ref=e2092]: rocket_launch
+                - text: Sling
+              - button "check_circle" [ref=e2093]:
+                - generic [ref=e2094]: check_circle
+              - button "pause_circle" [ref=e2095]:
+                - generic [ref=e2096]: pause_circle
+              - button "cancel" [ref=e2097]:
+                - generic [ref=e2098]: cancel
+              - button "person_add" [ref=e2099]:
+                - generic [ref=e2100]: person_add
+    - complementary [ref=e240]:
+      - generic [ref=e241]:
+        - heading "Activity" [level=2] [ref=e242]
+        - button "clear_all" [ref=e243] [cursor=pointer]:
+          - generic [ref=e244]: clear_all
+      - generic [ref=e245]:
+        - generic [ref=e246]:
+          - generic [ref=e248]: edit
+          - generic [ref=e249]:
+            - generic [ref=e250]:
+              - generic [ref=e251]: Issue Updated
+              - generic [ref=e252]: Just now
+            - generic [ref=e253]: session_start
+        - generic [ref=e254]:
+          - generic [ref=e256]: edit
+          - generic [ref=e257]:
+            - generic [ref=e258]:
+              - generic [ref=e259]: Issue Updated
+              - generic [ref=e260]: Just now
+            - generic [ref=e261]: session_start
+        - generic [ref=e262]:
+          - generic [ref=e264]: edit
+          - generic [ref=e265]:
+            - generic [ref=e266]:
+              - generic [ref=e267]: Issue Updated
+              - generic [ref=e268]: Just now
+            - generic [ref=e269]: session_start
+        - generic [ref=e270]:
+          - generic [ref=e272]: edit
+          - generic [ref=e273]:
+            - generic [ref=e274]:
+              - generic [ref=e275]: Issue Updated
+              - generic [ref=e276]: Just now
+            - generic [ref=e277]: session_start
+        - generic [ref=e278]:
+          - generic [ref=e280]: send
+          - generic [ref=e281]:
+            - generic [ref=e282]:
+              - generic [ref=e283]: Work Slung
+              - generic [ref=e284]: Just now
+            - generic [ref=e285]:
+              - text: Slung
+              - strong [ref=e286]: work
+              - text: to
+              - generic [ref=e287]:
+                - generic [ref=e288]: account_balance
+                - text: mayor
+        - generic [ref=e289]:
+          - generic [ref=e291]: edit
+          - generic [ref=e292]:
+            - generic [ref=e293]:
+              - generic [ref=e294]: Issue Updated
+              - generic [ref=e295]: Just now
+            - generic [ref=e296]: spawn
+        - generic [ref=e297]:
+          - generic [ref=e299]: edit
+          - generic [ref=e300]:
+            - generic [ref=e301]:
+              - generic [ref=e302]: Issue Updated
+              - generic [ref=e303]: Just now
+            - generic [ref=e304]: session_start
+        - generic [ref=e305]:
+          - generic [ref=e307]: edit
+          - generic [ref=e308]:
+            - generic [ref=e309]:
+              - generic [ref=e310]: Issue Updated
+              - generic [ref=e311]: Just now
+            - generic [ref=e312]: session_start
+        - generic [ref=e313]:
+          - generic [ref=e315]: edit
+          - generic [ref=e316]:
+            - generic [ref=e317]:
+              - generic [ref=e318]: Issue Updated
+              - generic [ref=e319]: Just now
+            - generic [ref=e320]: session_start
+        - generic [ref=e321]:
+          - generic [ref=e323]: send
+          - generic [ref=e324]:
+            - generic [ref=e325]:
+              - generic [ref=e326]: Work Slung
+              - generic [ref=e327]: Just now
+            - generic [ref=e328]:
+              - text: Slung
+              - strong [ref=e329]: work
+              - text: to
+              - generic [ref=e330]:
+                - generic [ref=e331]: account_balance
+                - text: mayor
+        - generic [ref=e332]:
+          - generic [ref=e334]: edit
+          - generic [ref=e335]:
+            - generic [ref=e336]:
+              - generic [ref=e337]: Issue Updated
+              - generic [ref=e338]: Just now
+            - generic [ref=e339]: spawn
+        - generic [ref=e340]:
+          - generic [ref=e342]: edit
+          - generic [ref=e343]:
+            - generic [ref=e344]:
+              - generic [ref=e345]: Issue Updated
+              - generic [ref=e346]: Just now
+            - generic [ref=e347]: session_start
+        - generic [ref=e348]:
+          - generic [ref=e350]: edit
+          - generic [ref=e351]:
+            - generic [ref=e352]:
+              - generic [ref=e353]: Issue Updated
+              - generic [ref=e354]: Just now
+            - generic [ref=e355]: session_start
+        - generic [ref=e356]:
+          - generic [ref=e358]: edit
+          - generic [ref=e359]:
+            - generic [ref=e360]:
+              - generic [ref=e361]: Issue Updated
+              - generic [ref=e362]: Just now
+            - generic [ref=e363]: session_start
+        - generic [ref=e364]:
+          - generic [ref=e366]: edit
+          - generic [ref=e367]:
+            - generic [ref=e368]:
+              - generic [ref=e369]: Issue Updated
+              - generic [ref=e370]: Just now
+            - generic [ref=e371]: session_start
+        - generic [ref=e372]:
+          - generic [ref=e374]: send
+          - generic [ref=e375]:
+            - generic [ref=e376]:
+              - generic [ref=e377]: Work Slung
+              - generic [ref=e378]: Just now
+            - generic [ref=e379]:
+              - text: Slung
+              - strong [ref=e380]: work
+              - text: to
+              - generic [ref=e381]:
+                - generic [ref=e382]: account_balance
+                - text: mayor
+        - generic [ref=e383]:
+          - generic [ref=e385]: edit
+          - generic [ref=e386]:
+            - generic [ref=e387]:
+              - generic [ref=e388]: Issue Updated
+              - generic [ref=e389]: Just now
+            - generic [ref=e390]: spawn
+        - generic [ref=e391]:
+          - generic [ref=e393]: edit
+          - generic [ref=e394]:
+            - generic [ref=e395]:
+              - generic [ref=e396]: Issue Updated
+              - generic [ref=e397]: Just now
+            - generic [ref=e398]: session_start
+        - generic [ref=e399]:
+          - generic [ref=e401]: edit
+          - generic [ref=e402]:
+            - generic [ref=e403]:
+              - generic [ref=e404]: Issue Updated
+              - generic [ref=e405]: Just now
+            - generic [ref=e406]: session_start
+        - generic [ref=e407]:
+          - generic [ref=e409]: send
+          - generic [ref=e410]:
+            - generic [ref=e411]:
+              - generic [ref=e412]: Work Slung
+              - generic [ref=e413]: Just now
+            - generic [ref=e414]:
+              - text: Slung
+              - strong [ref=e415]: work
+              - text: to
+              - generic [ref=e416]:
+                - generic [ref=e417]: account_balance
+                - text: mayor
+        - generic [ref=e418]:
+          - generic [ref=e420]: edit
+          - generic [ref=e421]:
+            - generic [ref=e422]:
+              - generic [ref=e423]: Issue Updated
+              - generic [ref=e424]: Just now
+            - generic [ref=e425]: spawn
+        - generic [ref=e426]:
+          - generic [ref=e428]: edit
+          - generic [ref=e429]:
+            - generic [ref=e430]:
+              - generic [ref=e431]: Issue Updated
+              - generic [ref=e432]: Just now
+            - generic [ref=e433]: session_start
+        - generic [ref=e434]:
+          - generic [ref=e436]: edit
+          - generic [ref=e437]:
+            - generic [ref=e438]:
+              - generic [ref=e439]: Issue Updated
+              - generic [ref=e440]: Just now
+            - generic [ref=e441]: session_start
+        - generic [ref=e442]:
+          - generic [ref=e444]: edit
+          - generic [ref=e445]:
+            - generic [ref=e446]:
+              - generic [ref=e447]: Issue Updated
+              - generic [ref=e448]: Just now
+            - generic [ref=e449]: nudge
+        - generic [ref=e450]:
+          - generic [ref=e452]: edit
+          - generic [ref=e453]:
+            - generic [ref=e454]:
+              - generic [ref=e455]: Issue Updated
+              - generic [ref=e456]: Just now
+            - generic [ref=e457]: session_start
+        - generic [ref=e458]:
+          - generic [ref=e460]: edit
+          - generic [ref=e461]:
+            - generic [ref=e462]:
+              - generic [ref=e463]: Issue Updated
+              - generic [ref=e464]: Just now
+            - generic [ref=e465]: nudge
+        - generic [ref=e466]:
+          - generic [ref=e468]: task_alt
+          - generic [ref=e469]:
+            - generic [ref=e470]:
+              - generic [ref=e471]: Work Complete
+              - generic [ref=e472]: Just now
+            - generic [ref=e473]: "done: gg-t2c"
+        - generic [ref=e474]:
+          - generic [ref=e476]: edit
+          - generic [ref=e477]:
+            - generic [ref=e478]:
+              - generic [ref=e479]: Issue Updated
+              - generic [ref=e480]: Just now
+            - generic [ref=e481]: "→ mayor/: Convoy complete: Work: Work view: add priority filter and group-by-rig for backlog triage"
+        - generic [ref=e482]:
+          - generic [ref=e484]: edit
+          - generic [ref=e485]:
+            - generic [ref=e486]:
+              - generic [ref=e487]: Issue Updated
+              - generic [ref=e488]: Just now
+            - generic [ref=e489]: session_start
+        - generic [ref=e490]:
+          - generic [ref=e492]: edit
+          - generic [ref=e493]:
+            - generic [ref=e494]:
+              - generic [ref=e495]: Issue Updated
+              - generic [ref=e496]: Just now
+            - generic [ref=e497]: nudge
+        - generic [ref=e498]:
+          - generic [ref=e500]: edit
+          - generic [ref=e501]:
+            - generic [ref=e502]:
+              - generic [ref=e503]: Issue Updated
+              - generic [ref=e504]: Just now
+            - generic [ref=e505]: session_start
+        - generic [ref=e506]:
+          - generic [ref=e508]: edit
+          - generic [ref=e509]:
+            - generic [ref=e510]:
+              - generic [ref=e511]: Issue Updated
+              - generic [ref=e512]: Just now
+            - generic [ref=e513]: session_start
+        - generic [ref=e514]:
+          - generic [ref=e516]: edit
+          - generic [ref=e517]:
+            - generic [ref=e518]:
+              - generic [ref=e519]: Issue Updated
+              - generic [ref=e520]: Just now
+            - generic [ref=e521]: session_start
+        - generic [ref=e522]:
+          - generic [ref=e524]: edit
+          - generic [ref=e525]:
+            - generic [ref=e526]:
+              - generic [ref=e527]: Issue Updated
+              - generic [ref=e528]: Just now
+            - generic [ref=e529]: session_start
+        - generic [ref=e530]:
+          - generic [ref=e532]: send
+          - generic [ref=e533]:
+            - generic [ref=e534]:
+              - generic [ref=e535]: Work Slung
+              - generic [ref=e536]: Just now
+            - generic [ref=e537]:
+              - text: Slung
+              - strong [ref=e538]: work
+              - text: to
+              - generic [ref=e539]:
+                - generic [ref=e540]: account_balance
+                - text: mayor
+        - generic [ref=e541]:
+          - generic [ref=e543]: edit
+          - generic [ref=e544]:
+            - generic [ref=e545]:
+              - generic [ref=e546]: Issue Updated
+              - generic [ref=e547]: Just now
+            - generic [ref=e548]: spawn
+        - generic [ref=e549]:
+          - generic [ref=e551]: task_alt
+          - generic [ref=e552]:
+            - generic [ref=e553]:
+              - generic [ref=e554]: Work Complete
+              - generic [ref=e555]: Just now
+            - generic [ref=e556]: "done: ftft-0qw"
+        - generic [ref=e557]:
+          - generic [ref=e559]: edit
+          - generic [ref=e560]:
+            - generic [ref=e561]:
+              - generic [ref=e562]: Issue Updated
+              - generic [ref=e563]: Just now
+            - generic [ref=e564]: "→ mayor/: Convoy complete: Work: Igor: revise design doc — Open WebUI backend + cross-platform + my Opus review notes"
+        - generic [ref=e565]:
+          - generic [ref=e567]: task_alt
+          - generic [ref=e568]:
+            - generic [ref=e569]:
+              - generic [ref=e570]: Work Complete
+              - generic [ref=e571]: Just now
+            - generic [ref=e572]: "done: ig-krk"
+        - generic [ref=e573]:
+          - generic [ref=e575]: edit
+          - generic [ref=e576]:
+            - generic [ref=e577]:
+              - generic [ref=e578]: Issue Updated
+              - generic [ref=e579]: Just now
+            - generic [ref=e580]: session_start
+        - generic [ref=e581]:
+          - generic [ref=e583]: edit
+          - generic [ref=e584]:
+            - generic [ref=e585]:
+              - generic [ref=e586]: Issue Updated
+              - generic [ref=e587]: Just now
+            - generic [ref=e588]: session_start
+        - generic [ref=e589]:
+          - generic [ref=e591]: edit
+          - generic [ref=e592]:
+            - generic [ref=e593]:
+              - generic [ref=e594]: Issue Updated
+              - generic [ref=e595]: Just now
+            - generic [ref=e596]: session_start
+        - generic [ref=e597]:
+          - generic [ref=e599]: edit
+          - generic [ref=e600]:
+            - generic [ref=e601]:
+              - generic [ref=e602]: Issue Updated
+              - generic [ref=e603]: Just now
+            - generic [ref=e604]: session_start
+        - generic [ref=e605]:
+          - generic [ref=e607]: edit
+          - generic [ref=e608]:
+            - generic [ref=e609]:
+              - generic [ref=e610]: Issue Updated
+              - generic [ref=e611]: Just now
+            - generic [ref=e612]: session_start
+        - generic [ref=e613]:
+          - generic [ref=e615]: edit
+          - generic [ref=e616]:
+            - generic [ref=e617]:
+              - generic [ref=e618]: Issue Updated
+              - generic [ref=e619]: Just now
+            - generic [ref=e620]: session_start
+        - generic [ref=e621]:
+          - generic [ref=e623]: send
+          - generic [ref=e624]:
+            - generic [ref=e625]:
+              - generic [ref=e626]: Work Slung
+              - generic [ref=e627]: Just now
+            - generic [ref=e628]:
+              - text: Slung
+              - strong [ref=e629]: work
+              - text: to
+              - generic [ref=e630]:
+                - generic [ref=e631]: account_balance
+                - text: mayor
+        - generic [ref=e632]:
+          - generic [ref=e634]: edit
+          - generic [ref=e635]:
+            - generic [ref=e636]:
+              - generic [ref=e637]: Issue Updated
+              - generic [ref=e638]: Just now
+            - generic [ref=e639]: spawn
+        - generic [ref=e640]:
+          - generic [ref=e642]: edit
+          - generic [ref=e643]:
+            - generic [ref=e644]:
+              - generic [ref=e645]: Issue Updated
+              - generic [ref=e646]: Just now
+            - generic [ref=e647]: session_start
+        - generic [ref=e648]:
+          - generic [ref=e650]: edit
+          - generic [ref=e651]:
+            - generic [ref=e652]:
+              - generic [ref=e653]: Issue Updated
+              - generic [ref=e654]: Just now
+            - generic [ref=e655]: session_start
+        - generic [ref=e656]:
+          - generic [ref=e658]: edit
+          - generic [ref=e659]:
+            - generic [ref=e660]:
+              - generic [ref=e661]: Issue Updated
+              - generic [ref=e662]: Just now
+            - generic [ref=e663]: session_start
+        - generic [ref=e664]:
+          - generic [ref=e666]: send
+          - generic [ref=e667]:
+            - generic [ref=e668]:
+              - generic [ref=e669]: Work Slung
+              - generic [ref=e670]: Just now
+            - generic [ref=e671]:
+              - text: Slung
+              - strong [ref=e672]: work
+              - text: to
+              - generic [ref=e673]:
+                - generic [ref=e674]: account_balance
+                - text: mayor
+        - generic [ref=e675]:
+          - generic [ref=e677]: edit
+          - generic [ref=e678]:
+            - generic [ref=e679]:
+              - generic [ref=e680]: Issue Updated
+              - generic [ref=e681]: Just now
+            - generic [ref=e682]: spawn
+        - generic [ref=e683]:
+          - generic [ref=e685]: edit
+          - generic [ref=e686]:
+            - generic [ref=e687]:
+              - generic [ref=e688]: Issue Updated
+              - generic [ref=e689]: Just now
+            - generic [ref=e690]: session_start
+        - generic [ref=e691]:
+          - generic [ref=e693]: edit
+          - generic [ref=e694]:
+            - generic [ref=e695]:
+              - generic [ref=e696]: Issue Updated
+              - generic [ref=e697]: Just now
+            - generic [ref=e698]: session_start
+        - generic [ref=e699]:
+          - generic [ref=e701]: edit
+          - generic [ref=e702]:
+            - generic [ref=e703]:
+              - generic [ref=e704]: Issue Updated
+              - generic [ref=e705]: Just now
+            - generic [ref=e706]: session_start
+        - generic [ref=e707]:
+          - generic [ref=e709]: edit
+          - generic [ref=e710]:
+            - generic [ref=e711]:
+              - generic [ref=e712]: Issue Updated
+              - generic [ref=e713]: Just now
+            - generic [ref=e714]: session_start
+        - generic [ref=e715]:
+          - generic [ref=e717]: edit
+          - generic [ref=e718]:
+            - generic [ref=e719]:
+              - generic [ref=e720]: Issue Updated
+              - generic [ref=e721]: Just now
+            - generic [ref=e722]: session_start
+        - generic [ref=e723]:
+          - generic [ref=e725]: edit
+          - generic [ref=e726]:
+            - generic [ref=e727]:
+              - generic [ref=e728]: Issue Updated
+              - generic [ref=e729]: Just now
+            - generic [ref=e730]: session_start
+        - generic [ref=e731]:
+          - generic [ref=e733]: edit
+          - generic [ref=e734]:
+            - generic [ref=e735]:
+              - generic [ref=e736]: Issue Updated
+              - generic [ref=e737]: Just now
+            - generic [ref=e738]: session_start
+        - generic [ref=e739]:
+          - generic [ref=e741]: edit
+          - generic [ref=e742]:
+            - generic [ref=e743]:
+              - generic [ref=e744]: Issue Updated
+              - generic [ref=e745]: Just now
+            - generic [ref=e746]: session_start
+        - generic [ref=e747]:
+          - generic [ref=e749]: edit
+          - generic [ref=e750]:
+            - generic [ref=e751]:
+              - generic [ref=e752]: Issue Updated
+              - generic [ref=e753]: Just now
+            - generic [ref=e754]: session_start
+        - generic [ref=e755]:
+          - generic [ref=e757]: edit
+          - generic [ref=e758]:
+            - generic [ref=e759]:
+              - generic [ref=e760]: Issue Updated
+              - generic [ref=e761]: Just now
+            - generic [ref=e762]: "→ mayor/: Convoy complete: Work: Igor: setup, dependencies, and prerequisites"
+        - generic [ref=e763]:
+          - generic [ref=e765]: task_alt
+          - generic [ref=e766]:
+            - generic [ref=e767]:
+              - generic [ref=e768]: Work Complete
+              - generic [ref=e769]: Just now
+            - generic [ref=e770]: "done: ig-uqt"
+        - generic [ref=e771]:
+          - generic [ref=e773]: edit
+          - generic [ref=e774]:
+            - generic [ref=e775]:
+              - generic [ref=e776]: Issue Updated
+              - generic [ref=e777]: Just now
+            - generic [ref=e778]: session_start
+        - generic [ref=e779]:
+          - generic [ref=e781]: edit
+          - generic [ref=e782]:
+            - generic [ref=e783]:
+              - generic [ref=e784]: Issue Updated
+              - generic [ref=e785]: Just now
+            - generic [ref=e786]: session_start
+        - generic [ref=e787]:
+          - generic [ref=e789]: edit
+          - generic [ref=e790]:
+            - generic [ref=e791]:
+              - generic [ref=e792]: Issue Updated
+              - generic [ref=e793]: Just now
+            - generic [ref=e794]: session_start
+        - generic [ref=e795]:
+          - generic [ref=e797]: send
+          - generic [ref=e798]:
+            - generic [ref=e799]:
+              - generic [ref=e800]: Work Slung
+              - generic [ref=e801]: Just now
+            - generic [ref=e802]:
+              - text: Slung
+              - strong [ref=e803]: work
+              - text: to
+              - generic [ref=e804]:
+                - generic [ref=e805]: account_balance
+                - text: mayor
+        - generic [ref=e806]:
+          - generic [ref=e808]: edit
+          - generic [ref=e809]:
+            - generic [ref=e810]:
+              - generic [ref=e811]: Issue Updated
+              - generic [ref=e812]: Just now
+            - generic [ref=e813]: spawn
+        - generic [ref=e814]:
+          - generic [ref=e816]: edit
+          - generic [ref=e817]:
+            - generic [ref=e818]:
+              - generic [ref=e819]: Issue Updated
+              - generic [ref=e820]: Just now
+            - generic [ref=e821]: session_start
+        - generic [ref=e822]:
+          - generic [ref=e824]: edit
+          - generic [ref=e825]:
+            - generic [ref=e826]:
+              - generic [ref=e827]: Issue Updated
+              - generic [ref=e828]: Just now
+            - generic [ref=e829]: "→ mayor/: Convoy complete: Work: Igor: testing architecture and decisions"
+        - generic [ref=e830]:
+          - generic [ref=e832]: task_alt
+          - generic [ref=e833]:
+            - generic [ref=e834]:
+              - generic [ref=e835]: Work Complete
+              - generic [ref=e836]: Just now
+            - generic [ref=e837]: "done: ig-2wo"
+        - generic [ref=e838]:
+          - generic [ref=e840]: edit
+          - generic [ref=e841]:
+            - generic [ref=e842]:
+              - generic [ref=e843]: Issue Updated
+              - generic [ref=e844]: Just now
+            - generic [ref=e845]: session_start
+        - generic [ref=e846]:
+          - generic [ref=e848]: edit
+          - generic [ref=e849]:
+            - generic [ref=e850]:
+              - generic [ref=e851]: Issue Updated
+              - generic [ref=e852]: Just now
+            - generic [ref=e853]: session_start
+        - generic [ref=e854]:
+          - generic [ref=e856]: edit
+          - generic [ref=e857]:
+            - generic [ref=e858]:
+              - generic [ref=e859]: Issue Updated
+              - generic [ref=e860]: Just now
+            - generic [ref=e861]: session_start
+        - generic [ref=e862]:
+          - generic [ref=e864]: edit
+          - generic [ref=e865]:
+            - generic [ref=e866]:
+              - generic [ref=e867]: Issue Updated
+              - generic [ref=e868]: Just now
+            - generic [ref=e869]: session_start
+        - generic [ref=e870]:
+          - generic [ref=e872]: send
+          - generic [ref=e873]:
+            - generic [ref=e874]:
+              - generic [ref=e875]: Work Slung
+              - generic [ref=e876]: Just now
+            - generic [ref=e877]:
+              - text: Slung
+              - strong [ref=e878]: work
+              - text: to
+              - generic [ref=e879]:
+                - generic [ref=e880]: account_balance
+                - text: mayor
+        - generic [ref=e881]:
+          - generic [ref=e883]: edit
+          - generic [ref=e884]:
+            - generic [ref=e885]:
+              - generic [ref=e886]: Issue Updated
+              - generic [ref=e887]: Just now
+            - generic [ref=e888]: spawn
+        - generic [ref=e889]:
+          - generic [ref=e891]: edit
+          - generic [ref=e892]:
+            - generic [ref=e893]:
+              - generic [ref=e894]: Issue Updated
+              - generic [ref=e895]: Just now
+            - generic [ref=e896]: session_start
+        - generic [ref=e897]:
+          - generic [ref=e899]: edit
+          - generic [ref=e900]:
+            - generic [ref=e901]:
+              - generic [ref=e902]: Issue Updated
+              - generic [ref=e903]: Just now
+            - generic [ref=e904]: session_start
+        - generic [ref=e905]:
+          - generic [ref=e907]: send
+          - generic [ref=e908]:
+            - generic [ref=e909]:
+              - generic [ref=e910]: Work Slung
+              - generic [ref=e911]: Just now
+            - generic [ref=e912]:
+              - text: Slung
+              - strong [ref=e913]: work
+              - text: to
+              - generic [ref=e914]:
+                - generic [ref=e915]: account_balance
+                - text: mayor
+        - generic [ref=e916]:
+          - generic [ref=e918]: edit
+          - generic [ref=e919]:
+            - generic [ref=e920]:
+              - generic [ref=e921]: Issue Updated
+              - generic [ref=e922]: Just now
+            - generic [ref=e923]: spawn
+        - generic [ref=e924]:
+          - generic [ref=e926]: edit
+          - generic [ref=e927]:
+            - generic [ref=e928]:
+              - generic [ref=e929]: Issue Updated
+              - generic [ref=e930]: Just now
+            - generic [ref=e931]: "→ mayor/: Convoy complete: Work: Igor: revise design doc — Open WebUI backend + cross-platform + my Opus review notes"
+        - generic [ref=e932]:
+          - generic [ref=e934]: edit
+          - generic [ref=e935]:
+            - generic [ref=e936]:
+              - generic [ref=e937]: Issue Updated
+              - generic [ref=e938]: Just now
+            - generic [ref=e939]: nudge
+        - generic [ref=e940]:
+          - generic [ref=e942]: task_alt
+          - generic [ref=e943]:
+            - generic [ref=e944]:
+              - generic [ref=e945]: Work Complete
+              - generic [ref=e946]: Just now
+            - generic [ref=e947]: "done: ig-krk"
+        - generic [ref=e948]:
+          - generic [ref=e950]: edit
+          - generic [ref=e951]:
+            - generic [ref=e952]:
+              - generic [ref=e953]: Issue Updated
+              - generic [ref=e954]: Just now
+            - generic [ref=e955]: session_start
+        - generic [ref=e956]:
+          - generic [ref=e958]: edit
+          - generic [ref=e959]:
+            - generic [ref=e960]:
+              - generic [ref=e961]: Issue Updated
+              - generic [ref=e962]: Just now
+            - generic [ref=e963]: session_start
+        - generic [ref=e964]:
+          - generic [ref=e966]: edit
+          - generic [ref=e967]:
+            - generic [ref=e968]:
+              - generic [ref=e969]: Issue Updated
+              - generic [ref=e970]: Just now
+            - generic [ref=e971]: session_start
+        - generic [ref=e972]:
+          - generic [ref=e974]: edit
+          - generic [ref=e975]:
+            - generic [ref=e976]:
+              - generic [ref=e977]: Issue Updated
+              - generic [ref=e978]: Just now
+            - generic [ref=e979]: session_start
+        - generic [ref=e980]:
+          - generic [ref=e982]: send
+          - generic [ref=e983]:
+            - generic [ref=e984]:
+              - generic [ref=e985]: Work Slung
+              - generic [ref=e986]: Just now
+            - generic [ref=e987]:
+              - text: Slung
+              - strong [ref=e988]: work
+              - text: to
+              - generic [ref=e989]:
+                - generic [ref=e990]: account_balance
+                - text: mayor
+        - generic [ref=e991]:
+          - generic [ref=e993]: edit
+          - generic [ref=e994]:
+            - generic [ref=e995]:
+              - generic [ref=e996]: Issue Updated
+              - generic [ref=e997]: Just now
+            - generic [ref=e998]: spawn
+        - generic [ref=e999]:
+          - generic [ref=e1001]: edit
+          - generic [ref=e1002]:
+            - generic [ref=e1003]:
+              - generic [ref=e1004]: Issue Updated
+              - generic [ref=e1005]: Just now
+            - generic [ref=e1006]: session_start
+        - generic [ref=e1007]:
+          - generic [ref=e1009]: edit
+          - generic [ref=e1010]:
+            - generic [ref=e1011]:
+              - generic [ref=e1012]: Issue Updated
+              - generic [ref=e1013]: Just now
+            - generic [ref=e1014]: session_start
+        - generic [ref=e1015]:
+          - generic [ref=e1017]: edit
+          - generic [ref=e1018]:
+            - generic [ref=e1019]:
+              - generic [ref=e1020]: Issue Updated
+              - generic [ref=e1021]: Just now
+            - generic [ref=e1022]: nudge
+        - generic [ref=e1023]:
+          - generic [ref=e1025]: edit
+          - generic [ref=e1026]:
+            - generic [ref=e1027]:
+              - generic [ref=e1028]: Issue Updated
+              - generic [ref=e1029]: Just now
+            - generic [ref=e1030]: session_start
+        - generic [ref=e1031]:
+          - generic [ref=e1033]: edit
+          - generic [ref=e1034]:
+            - generic [ref=e1035]:
+              - generic [ref=e1036]: Issue Updated
+              - generic [ref=e1037]: Just now
+            - generic [ref=e1038]: session_start
+        - generic [ref=e1039]:
+          - generic [ref=e1041]: edit
+          - generic [ref=e1042]:
+            - generic [ref=e1043]:
+              - generic [ref=e1044]: Issue Updated
+              - generic [ref=e1045]: Just now
+            - generic [ref=e1046]: session_start
+        - generic [ref=e1047]:
+          - generic [ref=e1049]: edit
+          - generic [ref=e1050]:
+            - generic [ref=e1051]:
+              - generic [ref=e1052]: Issue Updated
+              - generic [ref=e1053]: Just now
+            - generic [ref=e1054]: session_start
+        - generic [ref=e1055]:
+          - generic [ref=e1057]: edit
+          - generic [ref=e1058]:
+            - generic [ref=e1059]:
+              - generic [ref=e1060]: Issue Updated
+              - generic [ref=e1061]: Just now
+            - generic [ref=e1062]: nudge
+        - generic [ref=e1063]:
+          - generic [ref=e1065]: edit
+          - generic [ref=e1066]:
+            - generic [ref=e1067]:
+              - generic [ref=e1068]: Issue Updated
+              - generic [ref=e1069]: Just now
+            - generic [ref=e1070]: session_start
+        - generic [ref=e1071]:
+          - generic [ref=e1073]: edit
+          - generic [ref=e1074]:
+            - generic [ref=e1075]:
+              - generic [ref=e1076]: Issue Updated
+              - generic [ref=e1077]: Just now
+            - generic [ref=e1078]: "→ deacon/: Re: PATTERN: 4 unmerged polecat branches - triaged, all benign"
+  - contentinfo [ref=e1079]:
+    - generic [ref=e1081]:
+      - generic [ref=e1082]: anchor
+      - generic [ref=e1083]: No work hooked
+    - generic [ref=e1085]: Ready
+    - generic [ref=e1087]:
+      - text: Press
+      - generic [ref=e1088]: "?"
+      - text: for help
