@@ -155,6 +155,10 @@ export function initModals() {
     showBeadDetailModal(e.detail.beadId, e.detail.bead);
   });
 
+  document.addEventListener(BEAD_SLING, (e) => {
+    openModal('sling', { bead: e.detail.beadId });
+  });
+
   document.addEventListener(AGENT_PEEK, (e) => {
     showPeekModal(e.detail.agentId);
   });
@@ -488,8 +492,22 @@ function initSlingModal(element, data) {
     });
   }
 
-  // Populate target dropdown with agents
+  // Restore last-used agent + merge strategy from localStorage
+  const savedAgent = localStorage.getItem('sling:agent');
+  const savedMergeStrategy = localStorage.getItem('sling:merge_strategy');
+  if (savedAgent && !data.agent) {
+    const agentSelect = element.querySelector('[name="agent"]');
+    if (agentSelect) agentSelect.value = savedAgent;
+  }
+  if (savedMergeStrategy && !data.merge_strategy) {
+    const mergeRadio = element.querySelector(`[name="merge_strategy"][value="${savedMergeStrategy}"]`);
+    if (mergeRadio) mergeRadio.checked = true;
+  }
+
+  // Populate target dropdown with rigs/agents
   populateTargetDropdown(element);
+  // Populate agent dropdown from /api/agents
+  populateAgentDropdown(element);
 }
 
 async function populateTargetDropdown(modalElement) {
@@ -577,10 +595,46 @@ async function populateTargetDropdown(modalElement) {
   }
 }
 
+async function populateAgentDropdown(modalElement) {
+  const agentSelect = modalElement.querySelector('[name="agent"]');
+  if (!agentSelect) return;
+
+  try {
+    const agents = await api.getAgents();
+    if (!agents || !agents.length) return;
+
+    // Clear and rebuild options with fetched agent list
+    agentSelect.innerHTML = '';
+    const defaultAgents = ['claude-sonnet', 'jasper', 'claude-haiku', 'claude'];
+    const dynamicAgents = agents
+      .map(a => a.id || a.address || a.name)
+      .filter(Boolean)
+      .filter(id => !defaultAgents.includes(id));
+
+    [...defaultAgents, ...dynamicAgents].forEach((agentId, i) => {
+      const option = document.createElement('option');
+      option.value = agentId;
+      option.textContent = i === 0 ? `${agentId} (default)` : agentId;
+      if (i === 0) option.selected = true;
+      agentSelect.appendChild(option);
+    });
+
+    // Restore saved preference
+    const saved = localStorage.getItem('sling:agent');
+    if (saved && agentSelect.querySelector(`option[value="${CSS.escape(saved)}"]`)) {
+      agentSelect.value = saved;
+    }
+  } catch {
+    // Keep the static options already in the DOM
+  }
+}
+
 async function handleSlingSubmit(form) {
   const bead = form.querySelector('[name="bead"]')?.value;
   const target = form.querySelector('[name="target"]')?.value;
-  const molecule = form.querySelector('[name="molecule"]')?.value || undefined;
+  const agent = form.querySelector('[name="agent"]')?.value || undefined;
+  const merge_strategy = form.querySelector('[name="merge_strategy"]:checked')?.value || undefined;
+  const args = form.querySelector('[name="args"]')?.value || undefined;
   const quality = form.querySelector('[name="quality"]')?.value || undefined;
 
   if (!bead || !target) {
@@ -588,12 +642,16 @@ async function handleSlingSubmit(form) {
     return;
   }
 
+  // Persist last-used preferences
+  if (agent) localStorage.setItem('sling:agent', agent);
+  if (merge_strategy) localStorage.setItem('sling:merge_strategy', merge_strategy);
+
   // Close modal immediately and show progress toast
   showToast(`Slinging ${bead} → ${target}...`, 'info');
   closeAllModals();
 
   // Run in background (non-blocking)
-  api.sling(bead, target, { molecule, quality }).then(result => {
+  api.sling(bead, target, { agent, merge_strategy, args, quality }).then(result => {
     showToast(`Work slung: ${bead} → ${target}`, 'success');
     // Dispatch event
     document.dispatchEvent(new CustomEvent(WORK_SLUNG, { detail: result }));

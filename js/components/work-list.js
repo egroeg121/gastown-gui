@@ -9,7 +9,7 @@ import { showToast } from './toast.js';
 import { escapeHtml, truncate } from '../utils/html.js';
 import { formatTimeAgoOrDate } from '../utils/formatting.js';
 import { getBeadPriority, isUserVisibleWorkBead } from '../shared/beads.js';
-import { BEAD_DETAIL, WORK_REFRESH } from '../shared/events.js';
+import { BEAD_DETAIL, BEAD_SLING, WORK_REFRESH } from '../shared/events.js';
 import { TIMING_MS } from '../shared/timing.js';
 import { getStaggerClass } from '../shared/animations.js';
 import { parseCloseReason } from '../shared/close-reason.js';
@@ -108,6 +108,21 @@ export function renderWorkList(container, beads) {
       const action = btn.dataset.action;
       const beadId = btn.dataset.beadId;
       await handleWorkAction(action, beadId, btn);
+    });
+  });
+
+  // Add sling button handlers
+  container.querySelectorAll('.btn-sling').forEach(btn => {
+    btn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const beadId = btn.dataset.beadId;
+      document.dispatchEvent(new CustomEvent(BEAD_SLING, { detail: { beadId } }));
+      // Brief visual highlight on the card
+      const card = btn.closest('.bead-card');
+      if (card) {
+        card.classList.add('sling-highlight');
+        setTimeout(() => card.classList.remove('sling-highlight'), 2000);
+      }
     });
   });
 }
@@ -230,6 +245,17 @@ function renderBeadCard(bead, index) {
         </div>
         ${status !== 'closed' ? `
           <div class="bead-actions">
+            ${status === 'in_progress' || status === 'in-progress' ? `
+              <button class="btn btn-xs btn-ghost btn-sling" data-bead-id="${bead.id}" title="Already in flight" disabled>
+                <span class="material-icons">rocket_launch</span>
+                Sling
+              </button>
+            ` : `
+              <button class="btn btn-xs btn-primary-ghost btn-sling" data-bead-id="${bead.id}" title="Sling to agent">
+                <span class="material-icons">rocket_launch</span>
+                Sling
+              </button>
+            `}
             <button class="btn btn-xs btn-success-ghost" data-action="done" data-bead-id="${bead.id}" title="Mark as done">
               <span class="material-icons">check_circle</span>
             </button>

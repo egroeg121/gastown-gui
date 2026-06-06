@@ -86,6 +86,8 @@ export const api = {
       molecule: options.molecule,
       quality: options.quality,
       args: options.args,
+      agent: options.agent,
+      merge_strategy: options.merge_strategy,
     });
   },
 

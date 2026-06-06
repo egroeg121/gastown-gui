@@ -514,6 +514,30 @@
             </select>
           </div>
           <div class="form-group">
+            <label for="sling-agent">Agent</label>
+            <select id="sling-agent" name="agent">
+              <option value="claude-sonnet">claude-sonnet (default)</option>
+              <option value="jasper">jasper (Opus)</option>
+              <option value="claude-haiku">claude-haiku</option>
+              <option value="claude">claude</option>
+              <!-- Populated dynamically -->
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Merge Strategy</label>
+            <div class="radio-group">
+              <label class="radio-label">
+                <input type="radio" name="merge_strategy" value="mr" checked> Merge queue (default)
+              </label>
+              <label class="radio-label">
+                <input type="radio" name="merge_strategy" value="local"> Local
+              </label>
+              <label class="radio-label">
+                <input type="radio" name="merge_strategy" value="direct"> Direct
+              </label>
+            </div>
+          </div>
+          <div class="form-group">
             <label for="sling-quality">Quality</label>
             <select id="sling-quality" name="quality">
               <option value="shiny">Shiny (default)</option>
@@ -523,7 +547,7 @@
           </div>
           <div class="form-group">
             <label for="sling-args">Instructions (optional)</label>
-            <textarea id="sling-args" name="molecule" placeholder="Additional instructions for the worker" rows="3"></textarea>
+            <textarea id="sling-args" name="args" placeholder="Additional instructions for the worker" rows="3"></textarea>
           </div>
           <div class="modal-footer">
             <button type="button" class="btn btn-secondary" data-modal-close>Cancel</button>
